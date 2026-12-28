@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "Azman Feed",
-  "updated": "2026-11-19T21:11:03Z",
+  "updated": "2026-12-28T22:34:04Z",
   "packages": [
     {
       "id": "azman-panel",
@@ -234,9 +234,9 @@
     {
       "id": "freetvplayer",
       "name": "FreeTV Player",
-      "version": "2026.11.19-2151",
+      "version": "2026.12.28-2247",
       "category": "Pluginy",
-      "description": "Usprawniono pobieranie EPG przez API AZMAN dla wygenerowanych bukietów. Wyłączono pobieranie EPG po restarcie GUI; automatyczne aktualizacje działają według harmonogramu. Pełne aktualizacje: 07:15 i 17:15; dodatkowe LG, TCL i Xiaomi: 03:15, 11:15 i 23:15 czasu polskiego, tylko dla bukietów obecnych na boxie. Usprawniono zapis dużej liczby wydarzeń i diagnostykę błędów. Usunięto zbędną pozycję zgody z menu FTVP — jego bukiety nie wymagają zgody. Usunięto powtarzanie początku opisu audycji. Dodano w menu informację o niezależnym działaniu EPG w FTVP i godzinach aktualizacji.",
+      "description": "Dodano Viva Live TV z obsluga bezplatnego konta i trybem goscia. Bukiety zachowuja kolejnosc katalogow providerow; Arte PL nadal prezentuje najnowsze materialy VOD na gorze. Ekran glowny wyswietla 7 kafelkow w wierszu, maksymalnie 28 na jednej stronie. Usprawniono odswiezanie adresow transmisji oraz kolejnosc zamykania proxy i sesji. Dodano ograniczone ponawianie odczytow katalogow przy przejsciowych awariach sieci i serwera, walidacje bukietow przed zapisem oraz klasyfikacje bledow providerow. Rozszerzono diagnostyke o stan proxy, aktywnosc transmisji i wyniki operacji providerow. Uporzadkowano wspolny mapper EPG, zachowano aliasy Waipu i Telewizjaonline oraz poprawke opisow wydarzen EPG. Podzielono kod na moduly odtwarzania, logowania, zadan GUI i generowania bukietow oraz usunieto nieuzywane mechanizmy.",
       "python": [
         "3.9",
         "3.12",
@@ -249,20 +249,20 @@
       "package": "enigma2-plugin-extensions--azman-freetvplayer",
       "variants": {
         "py39": {
-          "ipk": "py39/enigma2-plugin-extensions--azman-freetvplayer-py39_2026.11.19-2151_all.ipk",
-          "sha256": "d8274d82055182922701693ba334d07c8e8edbcdd68264f162f2378d1686512c"
+          "ipk": "py39/enigma2-plugin-extensions--azman-freetvplayer-py39_2026.12.28-2247_all.ipk",
+          "sha256": "a29c990519f0141533ccef920b36c182d006a73fb6b8df8b1c5456ece6a68de6"
         },
         "py312": {
-          "ipk": "py312/enigma2-plugin-extensions--azman-freetvplayer-py312_2026.11.19-2151_all.ipk",
-          "sha256": "77320cb9bdfaf17117400ef3e6d962514283dab83aa4a1eb9a430e6fc1ae4aa3"
+          "ipk": "py312/enigma2-plugin-extensions--azman-freetvplayer-py312_2026.12.28-2247_all.ipk",
+          "sha256": "13d77af3090d1282c26259546fb7ff235b524bbe11e344d58fe1a58aecc49565"
         },
         "py313": {
-          "ipk": "py313/enigma2-plugin-extensions--azman-freetvplayer-py313_2026.11.19-2151_all.ipk",
-          "sha256": "1456d26ca5016e3da35f9b8dfc43be57bad3081085a02e72a06502ba78be213c"
+          "ipk": "py313/enigma2-plugin-extensions--azman-freetvplayer-py313_2026.12.28-2247_all.ipk",
+          "sha256": "1682bde22b67b4e5ea75bc9e1ca6c089dbcfc1824ced5aa30759ff19af42deff"
         },
         "py314": {
-          "ipk": "py314/enigma2-plugin-extensions--azman-freetvplayer-py314_2026.11.19-2151_all.ipk",
-          "sha256": "861f106cdf8d9b033c626667acd77baf25e6dae8fb24157e17b2aade2d0b08df"
+          "ipk": "py314/enigma2-plugin-extensions--azman-freetvplayer-py314_2026.12.28-2247_all.ipk",
+          "sha256": "b3318eb58f64800d32aabed28eb8491495fc566944c0adbc649102fef521d392"
         }
       },
       "protected": true
