@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "Azman Feed",
-  "updated": "2026-12-29T20:24:54Z",
+  "updated": "2026-12-30T20:29:31Z",
   "packages": [
     {
       "id": "azman-panel",
@@ -234,9 +234,9 @@
     {
       "id": "freetvplayer",
       "name": "FreeTV Player",
-      "version": "2026.12.29-0105",
+      "version": "2026.12.30-2110",
       "category": "Pluginy",
-      "description": "Dodano Pluto TV z wyborem katalogu DE lub UK podczas generowania bukietu oraz cztery kanaly Hallmark Non-Stop. Oba zrodla dzialaja bez lokalnego FastChannels. Usprawniono ikony Hallmark+, Pluto TV i Viva Live TV, dopasowujac je do stylu kafelkow FTVP.",
+      "description": "Dodano jednoczesne generowanie dwoch bukietow Pluto TV (DE i UK) z niezaleznym EPG. Poprawiono mapowanie EPG Pluto TV i Hallmark+ wedlug nazw kanalow oraz regionu. Odswiezanie wszystkich bukietow obejmuje oba kraje. Zachowano wczesniejsza poprawke Channelbox.",
       "python": [
         "3.9",
         "3.12",
@@ -249,20 +249,20 @@
       "package": "enigma2-plugin-extensions--azman-freetvplayer",
       "variants": {
         "py39": {
-          "ipk": "py39/enigma2-plugin-extensions--azman-freetvplayer-py39_2026.12.29-0105_all.ipk",
-          "sha256": "72716abb737fcaf5b80f8118d4da4f7206dfae8ddaf1fde10dd24d6ebdc1677b"
+          "ipk": "py39/enigma2-plugin-extensions--azman-freetvplayer-py39_2026.12.30-2110_all.ipk",
+          "sha256": "857fcb3242a88ef0e210e9e4028e1711333f904293676cd22b032435f0e369d3"
         },
         "py312": {
-          "ipk": "py312/enigma2-plugin-extensions--azman-freetvplayer-py312_2026.12.29-0105_all.ipk",
-          "sha256": "591c79786c680efccbc81f70d7940610e98b29ea0d6ab3a3d01ca2d2f20058d3"
+          "ipk": "py312/enigma2-plugin-extensions--azman-freetvplayer-py312_2026.12.30-2110_all.ipk",
+          "sha256": "80edfe5f5a593988c4fb2baf671141110b8d4b35d2b0b54b36fd54b8c5c39984"
         },
         "py313": {
-          "ipk": "py313/enigma2-plugin-extensions--azman-freetvplayer-py313_2026.12.29-0105_all.ipk",
-          "sha256": "159da4f1507e033855e8e53c2afc91f171c7854459dfa6a16276e3c0eefb2f2b"
+          "ipk": "py313/enigma2-plugin-extensions--azman-freetvplayer-py313_2026.12.30-2110_all.ipk",
+          "sha256": "faabc5307d1fa6cd61221c01cb75d8546a57aa47e6d2e8542b03e0e2521c4d9d"
         },
         "py314": {
-          "ipk": "py314/enigma2-plugin-extensions--azman-freetvplayer-py314_2026.12.29-0105_all.ipk",
-          "sha256": "bbc3042dfbc798e0f8443e886242159f3ab777c1ae086d870b0fa1255876bc99"
+          "ipk": "py314/enigma2-plugin-extensions--azman-freetvplayer-py314_2026.12.30-2110_all.ipk",
+          "sha256": "46a63bdf3b78fc17d1bcaa6b17ff328b16121f5a8e144a058bef3f9212dce52a"
         }
       },
       "protected": true
