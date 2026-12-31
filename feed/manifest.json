@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "Azman Feed",
-  "updated": "2026-12-30T20:29:31Z",
+  "updated": "2026-12-31T10:20:32Z",
   "packages": [
     {
       "id": "azman-panel",
@@ -234,9 +234,9 @@
     {
       "id": "freetvplayer",
       "name": "FreeTV Player",
-      "version": "2026.12.30-2110",
+      "version": "2026.12.31-0955",
       "category": "Pluginy",
-      "description": "Dodano jednoczesne generowanie dwoch bukietow Pluto TV (DE i UK) z niezaleznym EPG. Poprawiono mapowanie EPG Pluto TV i Hallmark+ wedlug nazw kanalow oraz regionu. Odswiezanie wszystkich bukietow obejmuje oba kraje. Zachowano wczesniejsza poprawke Channelbox.",
+      "description": "Dodano Samsung TV Plus z wyborem DE, UK lub obu krajów oraz osobnymi bukietami. Dodano Free Live Sports z weryfikacją dostępności kanałów w danym regionie. Zachowano numerację katalogów i pobieranie świeżych adresów HLS podczas strojenia. EPG dla nowych providerów będzie rozwijane w kolejnym etapie. Wydanie zawiera wcześniej opublikowaną poprawkę Channelbox.",
       "python": [
         "3.9",
         "3.12",
@@ -249,20 +249,20 @@
       "package": "enigma2-plugin-extensions--azman-freetvplayer",
       "variants": {
         "py39": {
-          "ipk": "py39/enigma2-plugin-extensions--azman-freetvplayer-py39_2026.12.30-2110_all.ipk",
-          "sha256": "857fcb3242a88ef0e210e9e4028e1711333f904293676cd22b032435f0e369d3"
+          "ipk": "py39/enigma2-plugin-extensions--azman-freetvplayer-py39_2026.12.31-0955_all.ipk",
+          "sha256": "0c74c6acd01e3bdc639cef1bf9e4c29c78fcf2d1ac3fed7ea311aa1758e85ce9"
         },
         "py312": {
-          "ipk": "py312/enigma2-plugin-extensions--azman-freetvplayer-py312_2026.12.30-2110_all.ipk",
-          "sha256": "80edfe5f5a593988c4fb2baf671141110b8d4b35d2b0b54b36fd54b8c5c39984"
+          "ipk": "py312/enigma2-plugin-extensions--azman-freetvplayer-py312_2026.12.31-0955_all.ipk",
+          "sha256": "4151e13c456df7ab44815c6daf58170cc76e511af9b4b8ff49670eaf491724b6"
         },
         "py313": {
-          "ipk": "py313/enigma2-plugin-extensions--azman-freetvplayer-py313_2026.12.30-2110_all.ipk",
-          "sha256": "faabc5307d1fa6cd61221c01cb75d8546a57aa47e6d2e8542b03e0e2521c4d9d"
+          "ipk": "py313/enigma2-plugin-extensions--azman-freetvplayer-py313_2026.12.31-0955_all.ipk",
+          "sha256": "40cca2bdd0fa424837bc81ca22799cebac10744854b26e56bf5d47164731a0fe"
         },
         "py314": {
-          "ipk": "py314/enigma2-plugin-extensions--azman-freetvplayer-py314_2026.12.30-2110_all.ipk",
-          "sha256": "46a63bdf3b78fc17d1bcaa6b17ff328b16121f5a8e144a058bef3f9212dce52a"
+          "ipk": "py314/enigma2-plugin-extensions--azman-freetvplayer-py314_2026.12.31-0955_all.ipk",
+          "sha256": "6cbaa7e0e1e5d1f03653f062832f4d4b7410927a5369664882e750a27736106c"
         }
       },
       "protected": true
